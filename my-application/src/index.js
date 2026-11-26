@@ -1,10 +1,14 @@
 import ReactDOM from 'react-dom/client';
-import React from "react"
-import { GettingStarted } from './components/gettingStarted.jsx';
+import { GettingStarted, headerStyle } from './components/gettingStarted.jsx';
+
+var applicationTheme = "Light";
+var sampleArray = [10, 20, 30]
+var employeeDetails = {
+    employeeAge: 30
+}
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-    <div style={{border: '1px solid red', padding: "20px"}}>
-        <h1>This is HTML Code</h1>
-        <GettingStarted></GettingStarted>
+    <div>
+        <GettingStarted userName="Anshul Gupta" themeColor={applicationTheme} sampleArray={sampleArray} employee={employeeDetails}></GettingStarted>
     </div>
 ); 
