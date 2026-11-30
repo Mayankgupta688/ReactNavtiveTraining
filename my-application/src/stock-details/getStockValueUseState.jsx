@@ -12,7 +12,6 @@ export function GetStockValue() {
     }, 2000);
 
     function refreshData() {
-        debugger;
         axios.get("https://priceapi.moneycontrol.com/pricefeed/bse/equitycash/SBI").then(function(response) {
             setStockPrice(response.data.data.pricecurrent);
         });
