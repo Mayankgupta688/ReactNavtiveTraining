@@ -1,4 +1,4 @@
-import { useRef, useState, useEffect } from 'react';
+import { useRef, useState, useEffect, useCallback } from 'react';
 export function UseRefExamples() {
     var useRefReference = useRef(0);
     var userClicks = useRef(0);
@@ -16,10 +16,10 @@ export function UseRefExamples() {
         });
     }, []);
 
-    function increaseRefValue() {
+    var increaseRefValue = useCallback(() => {
         useRefReference.current = useRefReference.current + 1;
         console.log("Current Value of Reference Variable is: " + useRefReference.current);
-    }
+    });
 
     function increaseStateValue() {
         setStateVariable(stateVariable + 1);
