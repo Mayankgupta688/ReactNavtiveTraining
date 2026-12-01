@@ -1,6 +1,12 @@
 import ReactDOM from 'react-dom/client';
-import { GetStockValue } from './stock-details/getStockValue';
+import { CustomHooks } from './components/customHooks';
+import { HighPricedStocks } from './components/highPricedStocks';
+import { LowPricedStocks } from './components/lowPricedStocks';
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-    <GetStockValue></GetStockValue>
+    <>
+        <CustomHooks></CustomHooks>
+        <HighPricedStocks></HighPricedStocks>
+        <LowPricedStocks></LowPricedStocks>
+    </>
 ); 

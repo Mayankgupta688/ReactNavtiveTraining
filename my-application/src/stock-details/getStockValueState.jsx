@@ -1,4 +1,4 @@
-import axios from "axios";
+    import axios from "axios";
 import { useState, useEffect, useRef } from "react";
 export function GetStockValue() {
     var [stockPrice, setStockPrice] = useState("100");

@@ -19,6 +19,7 @@ export function GetStockValue() {
         axios.get("https://priceapi.moneycontrol.com/pricefeed/bse/equitycash/SBI").then(function(response) {
                 
             // Because you are using [], which is ment to be only for first use, permanent snapshopt of Initial value;
+            
             // setStockPrice(response.data.data.pricecurrent);
             
             setStockPrice(function(previousValue) {
