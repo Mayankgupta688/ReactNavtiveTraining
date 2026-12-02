@@ -1,8 +1,7 @@
 import ReactDOM from 'react-dom/client';
-import { IncreasePerformance } from './components/increasePerformance';
-
+import {GrandParent} from './context/grandParent';
 ReactDOM.createRoot(document.getElementById('root')).render(
     <>
-        <IncreasePerformance></IncreasePerformance> 
+        <GrandParent></GrandParent>
     </>
-); 
+); yieldY
