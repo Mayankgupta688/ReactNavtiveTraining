@@ -19,7 +19,11 @@ export function GrandParent() {
 
     return (
         <div>
-            <GenerationalInfo.Provider value={generationalInfo}>
+            <GenerationalInfo.Provider value={{
+                generationalInfo: generationalInfo, 
+                setGenerationalInfo: setGenerationalInfo,
+                updateData: updateData
+            }}>
                 <h1>Grand Parent Component: {generationalInfo.village}</h1>
                 <h2>Grand Parent Component: {generationalInfo.surName}</h2>
                 <input type="button" value="Update Data" onClick={updateData} />
@@ -29,8 +33,6 @@ export function GrandParent() {
                     surName={generationalInfo.surName}>
                 </Parent>
             </GenerationalInfo.Provider><hr/>
-
-            <GrandGrandChild></GrandGrandChild>
         </div>
     )
 }   
