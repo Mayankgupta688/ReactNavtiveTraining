@@ -8,22 +8,13 @@ export function EmployeeList() {
     var [empList, setEmpList] = useState([]);
     var navigate = useNavigate()
 
-
     useEffect(() => {
         getData();
     }, [])
 
     function deleteEmployee(deleteEmployee) {
         Axios.delete("http://localhost:8000/employees/" + deleteEmployee.id).then(function() {
-            
-            // var newEmplList = empList.filter((employee) => {
-            //     return employee.id !== deleteEmployee.id
-            // });
-
-            // setEmpList(newEmplList); 
-
-            getData();
-
+            getData()
         })
     }
 
@@ -35,7 +26,6 @@ export function EmployeeList() {
 
     function modifyEmployee(employee) {
         navigate("/updateEmployee/" + employee.id)
-
     }
 
     return (
@@ -56,5 +46,3 @@ export function EmployeeList() {
         </>
     )
 }
-
-// localhost:3000/employees
