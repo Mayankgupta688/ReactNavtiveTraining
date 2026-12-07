@@ -2,26 +2,30 @@ import { BrowserRouter, Routes, Route, Link} from "react-router-dom";
 import { HomeComponent } from "./homeComponent";
 import { AboutComponent } from "./aboutComponent";
 import { HelpComponent } from "./helpComponent";
+import { EmployeeList } from "./employeeList";
+import {UpdateEmployee} from "./updateEmployee";
 
 export function MainComponent() {
     return (
         <div>
-            <header>This is Header</header>
             <BrowserRouter>
-                <h1>Welcome to My App</h1>
-                <p>This is the main component.</p>
-
                 <Link style={{marginRight: "7px"}} to="/home">Home</Link>
                 <Link style={{marginRight: "7px"}} to="/help">Help</Link>
                 <Link style={{marginRight: "7px"}} to="/about">About</Link>
+                <Link style={{marginRight: "7px"}} to="/employees">Employee List</Link><br/><br/>
 
                 <Routes>
-                    <Route style={{marginRight: "10px"}} path="/home" element={<HomeComponent /> } />
+                    <Route style={{marginRight: "10px"}} path="/home" element={<HomeComponent userName="Mayank" /> } />
                     <Route style={{marginRight: "10px"}} path="/help"  element={<HelpComponent /> }/>
                     <Route style={{marginRight: "10px"}} path="/about" element={<AboutComponent /> }/>
+                    <Route style={{marginRight: "10px"}} path="/employees" element={<EmployeeList /> }/>
+                    <Route style={{marginRight: "10px"}} path="/updateEmployee/:id" element={<UpdateEmployee /> }/>
                 </Routes><br/>
+
             </BrowserRouter>
-            <footer>This is Footer</footer>
         </div>
     );
 }
+
+// HigherOrderFunction
+// Lifting State Up<br/><br/>

@@ -1,3 +1,3 @@
-export function HomeComponent() {
-    return <h1>Home Component</h1>
+export function HomeComponent(props) {
+    return <h1>Home Component for {props.userName}</h1>
 }
