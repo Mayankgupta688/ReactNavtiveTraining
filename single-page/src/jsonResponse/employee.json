@@ -8,20 +8,6 @@
       "id": "0"
     },
     {
-      "empName": "Anshul Gupta",
-      "empAge": 35,
-      "empDesignation": "Director",
-      "empSalary": 20,
-      "id": "1"
-    },
-    {
-      "empName": "Ankit Gupta",
-      "empAge": 35,
-      "empDesignation": "Director",
-      "empSalary": 20,
-      "id": "2"
-    },
-    {
       "empName": "Aniket Gupta",
       "empAge": 35,
       "empDesignation": "Director",
