@@ -4,7 +4,7 @@ import Employee from "./components/employee";
 import empStyle from "./styling/empStyleFile";
 
 export default function MainComponent() {
-    debugger;
+
     var {employees, inputFunction} = useEmployee();
     return (
         <ScrollView tyle={empStyle.listEmployeePadding}>

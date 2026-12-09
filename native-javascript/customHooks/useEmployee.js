@@ -10,21 +10,20 @@ export default function useEmployee() {
     }, [])
 
     functionList.current.getData = () => {
-        debugger;
+
         Axios.get("http://localhost:8000/employees").then((response) => {
             setEmployees(response.data)
         });
     }
 
     functionList.current.deleteEmployee = (empId) => {
-        debugger;
+
         Axios.delete("http://localhost:8000/employees/" + empId).then((response) => {
             alert("Employee is Deleted");
             functionList.current.getData();
         });
     }
 
-    debugger
 
     return {
         employees: employees, 

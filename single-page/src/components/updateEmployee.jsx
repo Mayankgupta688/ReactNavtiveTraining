@@ -1,4 +1,4 @@
-import { get, put } from "axios";
+import Axios from "axios";
 import { useEffect, useState } from "react";
 import { useParams, useNavigate } from "react-router-dom"
 
@@ -10,7 +10,7 @@ export function UpdateEmployee() {
 
     useEffect(() => {
         debugger;
-        get("http://localhost:8000/employees/" + id).then((response) => {
+        Axios.get("http://localhost:8000/employees/" + id).then((response) => {
             debugger;
             setEmployee(response.data);
         })
@@ -24,7 +24,7 @@ export function UpdateEmployee() {
     }
 
     function saveEmployee() {
-        put("http://localhost:8000/employees/" + id, employee).then(response => {
+        Axios.put("http://localhost:8000/employees/" + id, employee).then(response => {
             navigate("/employees");
         });
     }
